@@ -7,3 +7,6 @@ The first goal was to learn how to use Functional Programming to clean up raw da
 # 📕 Logbook
 ## Week 1
 In this week the goal was to learn Functional Programming to clean up a dataset which was created by the students. We all had to fill out a survey with random questions like what pets do you have? What car do you want to drive when your older? and What is your eye color?.
+
+## Week 2
+In the second week we had to gather data from an external API, this was the first time doing this so this was quite the challenge for me.
